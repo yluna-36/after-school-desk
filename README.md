@@ -8,6 +8,20 @@
 
 拖着桌宠左右跑一圈，松手后点她打招呼。换到双人模式，试试[悄悄对视](https://yluna-36.github.io/inner/lab/attempts/noa-pet/#uniform/glance)，看看谁先转头。
 
+## 素材与分工
+
+这是我做的非官方同人桌宠。三位角色出自[《蔚蓝档案》](https://www.bluearchive-cn.com/)，游戏著作权人为 [NEXON Games](https://halfanniv.bluearchive-cn.com/)。下列角色设计和立绘署名按 [Schale DB](https://schaledb.com/student) 的对应服装版本列出。
+
+| 桌宠 | 造型和画面参考 | 我的工作 · YLUNA |
+| --- | --- | --- |
+| 生盐诺亚 | [常服版](https://wiki.biligame.com/ba/Noa)的角色设计为 Hwansang，立绘画师为 DoReMi。 | 把手、袖口和笔单独分层，补齐发丝，调校笔尖落纸、停笔和抬头的节奏。 |
+| 天雨亚子与空崎日奈 · 工作服 | [亚子](https://schaledb.com/student/ako)和[日奈](https://schaledb.com/student/hina)的常服设计与立绘均署名 DoReMi。日奈的造型还参考了[音彗こめと的漫画《勘違いヒナちゃん》](https://x.com/otohacomet_888/status/2003398746965705016)。 | 把两人转头的时间错开，做出「悄悄对视」，再编排递饭团、舞狮敲鼓等小剧场。 |
+| 亚子与日奈 · 礼服 | [亚子](https://schaledb.com/student/ako_dress)和[日奈](https://schaledb.com/student/hina_dress)的游戏礼服立绘均署名 DoReMi。另参考了游戏画面和漫画局部。 | 把弹琴、翻谱、起身和谢幕串成一场无声演出，用曲线画出纸页弯起的过程。 |
+
+我用 OpenAI 图像生成工具辅助绘制关键姿势、动作帧和窗边背景，把桌面版的六组单人动作和双人小剧场整理成 WebP 图集和动作包，再用 Canvas 实现拖动、变速和逐帧查看。
+
+日奈漫画的中文参考图另标有「里芙」「鲨鱼辣椒汉化」。工作服双人图、礼服日奈的漫画局部和亚子礼服参考图的具体作者与首发链接仍待核实。参考图的使用许可尚未核实。
+
 ## 两种画法，共用一条进度条
 
 | | 单人 | 双人 |
@@ -28,4 +42,4 @@
 
 用 Node.js 22 或更新版本运行 `node test.mjs`。测试使用模拟位图，对照 27 个动作包的长度检查全部索引、停留时间、取消加载与位图释放，无需联网。
 
-《蔚蓝档案》非官方同人网页桌宠。角色与原素材权利归原权利人。此处展示网页版交互，独立于电脑上的桌宠应用。
+网页版独立于电脑上的桌宠应用。角色与参考素材的权利归各自权利人所有。
